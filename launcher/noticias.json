@@ -1,0 +1,14 @@
+{
+ "cartazes": [
+  {"img": "ev_vila.jpg", "pt": ["Tolvgard renasceu", "Vila mais viva, água de verdade e um vulcão no horizonte"], "en": ["Tolvgard reborn", "A brighter village, living water and a volcano on the horizon"]},
+  {"img": "ev_rum.jpg", "pt": ["O retorno de Rum", "A Forja de Ignis cresceu. Encare o carneiro de fogo"], "en": ["The return of Rum", "The Forge of Ignis has grown. Face the ram of fire"]},
+  {"img": "ev_arena.jpg", "pt": ["Arena de luta", "Lute 1x1, 2x2, 3x3 ou 10 de uma vez"], "en": ["Battle arena", "Fight 1v1, 2v2, 3v3 or 10 at once"]},
+  {"img": "ev_ilha.jpg", "pt": ["Ilha dos Sonhos", "O começo da aventura ficou ainda mais colorido"], "en": ["Island of Dreams", "The adventure begins in full color"]}
+ ],
+ "noticias": [
+  {"tipo": "novidade", "data": "24/12", "pt": "Masmorra em grupo: até 4 jogadores contra o Rum", "en": "Group dungeon: up to 4 players against Rum"},
+  {"tipo": "novidade", "data": "24/12", "pt": "Menu do jogo no M e tudo no controle", "en": "Game menu on M and full gamepad support"},
+  {"tipo": "atualizacao", "data": "24/12", "pt": "Bichos mais espertos na masmorra", "en": "Smarter monsters in the dungeon"},
+  {"tipo": "novidade", "data": "24/12", "pt": "Mire a magia antes de soltar", "en": "Aim your spells before casting"}
+ ]
+}
