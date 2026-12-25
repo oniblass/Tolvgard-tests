@@ -6,6 +6,8 @@
   {"img": "ev_ilha.jpg", "pt": ["Ilha dos Sonhos", "O começo da aventura ficou ainda mais colorido"], "en": ["Island of Dreams", "The adventure begins in full color"]}
  ],
  "noticias": [
+  {"tipo": "novidade", "data": "25/12", "pt": "Até 6 personagens por conta, com um depósito só para todos", "en": "Up to 6 characters per account, all sharing one stash"},
+  {"tipo": "novidade", "data": "25/12", "pt": "Crie sua conta em tolvgard.tech e entre no jogo com ela", "en": "Create your account at tolvgard.tech, then sign in here"},
   {"tipo": "novidade", "data": "24/12", "pt": "21 missões na vila e na floresta. Diário na tecla N", "en": "21 quests in the village and forest. Journal on N"},
   {"tipo": "novidade", "data": "24/12", "pt": "Mundo online: entre com a sua conta e troque itens", "en": "Online world: sign in and trade items"},
   {"tipo": "novidade", "data": "24/12", "pt": "Moradores, gatos e cachorros pela vila, e casas para visitar", "en": "Villagers, cats, dogs and houses to visit"},
