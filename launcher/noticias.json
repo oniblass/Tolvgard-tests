@@ -6,9 +6,10 @@
   {"img": "ev_ilha.jpg", "pt": ["Ilha dos Sonhos", "O começo da aventura ficou ainda mais colorido"], "en": ["Island of Dreams", "The adventure begins in full color"]}
  ],
  "noticias": [
+  {"tipo": "novidade", "data": "24/12", "pt": "21 missões na vila e na floresta. Diário na tecla N", "en": "21 quests in the village and forest. Journal on N"},
+  {"tipo": "novidade", "data": "24/12", "pt": "Mundo online: entre com a sua conta e troque itens", "en": "Online world: sign in and trade items"},
+  {"tipo": "novidade", "data": "24/12", "pt": "Moradores, gatos e cachorros pela vila, e casas para visitar", "en": "Villagers, cats, dogs and houses to visit"},
   {"tipo": "novidade", "data": "24/12", "pt": "Masmorra em grupo: até 4 jogadores contra o Rum", "en": "Group dungeon: up to 4 players against Rum"},
-  {"tipo": "novidade", "data": "24/12", "pt": "Menu do jogo no M e tudo no controle", "en": "Game menu on M and full gamepad support"},
-  {"tipo": "atualizacao", "data": "24/12", "pt": "Bichos mais espertos na masmorra", "en": "Smarter monsters in the dungeon"},
-  {"tipo": "novidade", "data": "24/12", "pt": "Mire a magia antes de soltar", "en": "Aim your spells before casting"}
+  {"tipo": "novidade", "data": "24/12", "pt": "Menu do jogo no M e tudo no controle", "en": "Game menu on M and full gamepad support"}
  ]
 }
