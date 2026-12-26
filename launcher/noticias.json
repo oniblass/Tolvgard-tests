@@ -1,17 +1,19 @@
 {
  "cartazes": [
+  {"img": "ev_sonho.jpg", "pt": ["O sonho da Lettika", "A Maga das Estrelas chegou, e o Kaggi veio rindo atrás"], "en": ["Lettika's dream", "The Star Mage is here, and Kaggi came laughing behind"]},
   {"img": "ev_vila.jpg", "pt": ["Tolvgard renasceu", "Vila mais viva, água de verdade e um vulcão no horizonte"], "en": ["Tolvgard reborn", "A brighter village, living water and a volcano on the horizon"]},
   {"img": "ev_rum.jpg", "pt": ["O retorno de Rum", "A Forja de Ignis cresceu. Encare o carneiro de fogo"], "en": ["The return of Rum", "The Forge of Ignis has grown. Face the ram of fire"]},
   {"img": "ev_arena.jpg", "pt": ["Arena de luta", "Lute 1x1, 2x2, 3x3 ou 10 de uma vez"], "en": ["Battle arena", "Fight 1v1, 2v2, 3v3 or 10 at once"]},
   {"img": "ev_ilha.jpg", "pt": ["Ilha dos Sonhos", "O começo da aventura ficou ainda mais colorido"], "en": ["Island of Dreams", "The adventure begins in full color"]}
  ],
  "noticias": [
+  {"tipo": "novidade", "data": "26/12", "pt": "Dois heróis novos: Kaggi, o escudo que ri, e Lettika, a Maga das Estrelas", "en": "Two new heroes: Kaggi, the laughing shield, and Lettika, the Star Mage"},
+  {"tipo": "novidade", "data": "26/12", "pt": "Arena com torcida, base de vida e de dano, e golpes que dá para sentir", "en": "Arena with a cheering crowd, health and damage pads, and hits you can feel"},
+  {"tipo": "novidade", "data": "26/12", "pt": "Quatro classes equilibradas no PvP, e robôs das quatro para treinar", "en": "Four classes balanced for PvP, with bots of all four to train against"},
+  {"tipo": "novidade", "data": "26/12", "pt": "Dungeon de lava com cantos escuros e chefes mais difíceis", "en": "Lava dungeon with darker corners and tougher bosses"},
   {"tipo": "novidade", "data": "25/12", "pt": "Até 6 personagens por conta, com um depósito só para todos", "en": "Up to 6 characters per account, all sharing one stash"},
   {"tipo": "novidade", "data": "25/12", "pt": "Crie sua conta em tolvgard.tech e entre no jogo com ela", "en": "Create your account at tolvgard.tech, then sign in here"},
   {"tipo": "novidade", "data": "24/12", "pt": "21 missões na vila e na floresta. Diário na tecla N", "en": "21 quests in the village and forest. Journal on N"},
-  {"tipo": "novidade", "data": "24/12", "pt": "Mundo online: entre com a sua conta e troque itens", "en": "Online world: sign in and trade items"},
-  {"tipo": "novidade", "data": "24/12", "pt": "Moradores, gatos e cachorros pela vila, e casas para visitar", "en": "Villagers, cats, dogs and houses to visit"},
-  {"tipo": "novidade", "data": "24/12", "pt": "Masmorra em grupo: até 4 jogadores contra o Rum", "en": "Group dungeon: up to 4 players against Rum"},
-  {"tipo": "novidade", "data": "24/12", "pt": "Menu do jogo no M e tudo no controle", "en": "Game menu on M and full gamepad support"}
+  {"tipo": "novidade", "data": "24/12", "pt": "Masmorra em grupo: até 4 jogadores contra o Rum", "en": "Group dungeon: up to 4 players against Rum"}
  ]
 }
