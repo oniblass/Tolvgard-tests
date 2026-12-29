@@ -26,11 +26,11 @@
    "img": "ev_rum.jpg",
    "pt": [
     "O retorno de Rum",
-    "A Forja de Ignis cresceu. Encare o carneiro de fogo"
+    "A Forja de Ignis cresceu. Encare o bode de fogo"
    ],
    "en": [
     "The return of Rum",
-    "The Forge of Ignis has grown. Face the ram of fire"
+    "The Forge of Ignis has grown. Face the goat of fire"
    ]
   },
   {
@@ -57,6 +57,24 @@
   }
  ],
  "noticias": [
+  {
+   "tipo": "novidade",
+   "data": "29/12",
+   "pt": "Mapa do mundo em ilhas: clique numa região e viaje até lá",
+   "en": "World map in islands: click a region and travel there"
+  },
+  {
+   "tipo": "atualizacao",
+   "data": "29/12",
+   "pt": "Peça de chefe agora é rara e vem sempre roxa ou dourada",
+   "en": "Boss gear is now rare, and always purple or gold"
+  },
+  {
+   "tipo": "novidade",
+   "data": "29/12",
+   "pt": "Cada vitória contra o Rum rende uma Essência do Rum",
+   "en": "Every victory over Rum earns an Essence of Rum"
+  },
   {
    "tipo": "atualizacao",
    "data": "29/12",
