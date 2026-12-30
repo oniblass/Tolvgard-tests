@@ -60,6 +60,36 @@
   {
    "tipo": "novidade",
    "data": "29/12",
+   "pt": "Três conjuntos novos para os quatro heróis: Cogumelo, Pedra Rúnica e Ossos",
+   "en": "Three new sets for all four heroes: Mushroom, Runestone and Bones"
+  },
+  {
+   "tipo": "novidade",
+   "data": "29/12",
+   "pt": "Mirante novo na Árvore da Vida: deck de dragões, jardim florido e pôr do sol",
+   "en": "New lookout at the Tree of Life: dragon deck, flower garden and sunset"
+  },
+  {
+   "tipo": "novidade",
+   "data": "29/12",
+   "pt": "Escolha a cor do cabelo ao criar o personagem",
+   "en": "Pick your hair color when creating a character"
+  },
+  {
+   "tipo": "atualizacao",
+   "data": "29/12",
+   "pt": "Uma tecla para cada janela: B mochila, M mapa, N missões, U social, O opções",
+   "en": "One key per window: B backpack, M map, N quests, U social, O options"
+  },
+  {
+   "tipo": "novidade",
+   "data": "29/12",
+   "pt": "No controle, Start mostra um mouse na tela",
+   "en": "On a controller, Start brings up an on-screen mouse"
+  },
+  {
+   "tipo": "novidade",
+   "data": "29/12",
    "pt": "Mapa do mundo em ilhas: clique numa região e viaje até lá",
    "en": "World map in islands: click a region and travel there"
   },
@@ -98,30 +128,6 @@
    "data": "29/12",
    "pt": "Mapa dos cogumelos maior e monstros novos na floresta",
    "en": "A bigger mushroom map and new monsters in the forest"
-  },
-  {
-   "tipo": "novidade",
-   "data": "26/12",
-   "pt": "Dois heróis novos: Kaggi, o escudo que ri, e Lettika, a Maga das Estrelas",
-   "en": "Two new heroes: Kaggi, the laughing shield, and Lettika, the Star Mage"
-  },
-  {
-   "tipo": "novidade",
-   "data": "26/12",
-   "pt": "Arena com torcida, base de vida e de dano, e golpes que dá para sentir",
-   "en": "Arena with a cheering crowd, health and damage pads, and hits you can feel"
-  },
-  {
-   "tipo": "novidade",
-   "data": "26/12",
-   "pt": "Quatro classes equilibradas no PvP, e robôs das quatro para treinar",
-   "en": "Four classes balanced for PvP, with bots of all four to train against"
-  },
-  {
-   "tipo": "novidade",
-   "data": "26/12",
-   "pt": "Dungeon de lava com cantos escuros e chefes mais difíceis",
-   "en": "Lava dungeon with darker corners and tougher bosses"
   }
  ]
 }
